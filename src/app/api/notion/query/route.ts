@@ -3,7 +3,6 @@ import { NextResponse } from "next/server";
 const NOTION_TOKEN = process.env.NOTION_TOKEN;
 const NOTION_VERSION = "2022-06-28";
 
-// Database property names (override if your DB uses different names)
 const TITLE_PROP = "Title";
 const CONTENT_PROP = "Content";
 const TAGS_PROP = "Tags";
@@ -95,7 +94,6 @@ function plainTextFromProperty(prop: NotionTextProperty | undefined): string {
 }
 
 function resolveTitleProperty(props: Record<string, unknown>): NotionTextProperty | undefined {
-
   return (props[TITLE_PROP] as NotionTextProperty | undefined)
     ?? (props["Name"] as NotionTextProperty | undefined)
     ?? (props["Post"] as NotionTextProperty | undefined);

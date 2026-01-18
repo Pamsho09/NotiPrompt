@@ -10,10 +10,8 @@ import { useTeleprompter } from "../hooks/useTeleprompter";
 import { useBlockContent } from "../hooks/useBlockContent";
 
 export default function Page() {
-  // Filters state
   const filters = useFilters();
 
-  // Items query
   const { items, loading, selected, setSelected } = useItemsQuery({
     q: filters.q,
     tag: filters.tag,
@@ -22,10 +20,8 @@ export default function Page() {
     ready: filters.ready,
   });
 
-  // Teleprompter controls and autoscroll
   const teleprompter = useTeleprompter();
 
-  // Block content fetching
   const { fetchingContent, fetchBlockContent } = useBlockContent();
 
   const content = selected?.content || "";
@@ -34,7 +30,6 @@ export default function Page() {
     setSelected(item);
     teleprompter.handleSelect(item);
     
-    // Fetch block content
     await fetchBlockContent(item, (updatedItem) => {
       setSelected(updatedItem);
     });

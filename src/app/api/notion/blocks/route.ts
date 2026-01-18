@@ -25,7 +25,6 @@ export async function GET(req: Request) {
 
     const notionToken = ensureEnv(NOTION_TOKEN, "NOTION_TOKEN");
     
-    // Fetch blocks/children from Notion
     const notionRes = await fetch(
       `https://api.notion.com/v1/blocks/${pageId}/children?page_size=100`,
       {
@@ -48,7 +47,6 @@ export async function GET(req: Request) {
 
     const data = (await notionRes.json()) as NotionChildrenResponse;
 
-    // Convert Notion blocks to plain text
     const preserveMarks = url.searchParams.get("preserveMarks") === "true";
     const trimExtraBlankLines = url.searchParams.get("trimExtraBlankLines") !== "false";
     

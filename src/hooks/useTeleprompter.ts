@@ -31,7 +31,6 @@ export function useTeleprompter(): UseTeleprompterReturn {
   const [marginX, setMarginX] = useState(22);
   const [fullscreen, setFullscreen] = useState(false);
 
-  // Fullscreen toggle handler
   const toggleFullscreen = useCallback(async () => {
     if (!document.fullscreenElement) {
       try {
@@ -50,7 +49,6 @@ export function useTeleprompter(): UseTeleprompterReturn {
     }
   }, []);
 
-  // Listen for fullscreen changes (e.g., ESC key)
   useEffect(() => {
     const handleFullscreenChange = () => {
       setFullscreen(!!document.fullscreenElement);
@@ -60,7 +58,6 @@ export function useTeleprompter(): UseTeleprompterReturn {
     return () => document.removeEventListener("fullscreenchange", handleFullscreenChange);
   }, []);
 
-  // Autoscroll loop
   useEffect(() => {
     let raf: number | null = null;
     let last = 0;

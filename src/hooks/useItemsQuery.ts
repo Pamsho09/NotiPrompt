@@ -56,7 +56,6 @@ export function useItemsQuery(params: UseItemsQueryParams): UseItemsQueryReturn 
     fetchItems();
 
     return () => ctrl.abort();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [params.q, params.tag, params.status, params.type, params.ready]);
 
   return { items, loading, selected, setSelected };

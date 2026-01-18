@@ -21,10 +21,6 @@ export type NotionChildrenResponse = {
   next_cursor: string | null;
 };
 
-/**
- * Convierte un array rich_text de Notion a string.
- * Si preserveMarks=true, agrega marcadores simples (**, *, ` `).
- */
 function richTextToString(rich: NotionRichText[] = [], preserveMarks = false): string {
   if (!preserveMarks) return rich.map((r) => r.plain_text).join("");
 
@@ -33,14 +29,12 @@ function richTextToString(rich: NotionRichText[] = [], preserveMarks = false): s
       const t = r.plain_text ?? "";
       const a = r.annotations ?? {};
 
-      // orden de envoltura (code primero para que no choque con **)
       let out = t;
       if (a.code) out = `\`${out}\``;
 
       if (a.bold) out = `**${out}**`;
       if (a.italic) out = `*${out}*`;
 
-      // underline/strikethrough: opcional (markdown no estándar para underline)
       if (a.strikethrough) out = `~~${out}~~`;
       if (a.underline) out = `__${out}__`;
 
@@ -49,11 +43,6 @@ function richTextToString(rich: NotionRichText[] = [], preserveMarks = false): s
     .join("");
 }
 
-/**
- * Convierte la respuesta /children de Notion a texto plano formateado.
- * - preserveMarks: conserva bold/italic/code en markdown simple
- * - trimExtraBlankLines: limpia saltos de línea repetidos
- */
 export function notionBlocksToPlainText(
   data: NotionChildrenResponse,
   options?: { preserveMarks?: boolean; trimExtraBlankLines?: boolean }
@@ -69,12 +58,11 @@ export function notionBlocksToPlainText(
   for (const block of data.results ?? []) {
     const t = block.type;
 
-    // helper para cortar listas numeradas cuando cambia el tipo
     const closeNumberedIfNeeded = () => {
       if (inNumberedList) {
         inNumberedList = false;
         orderedNumber = 0;
-        lines.push(""); // separación visual después de una lista
+        lines.push("");
       }
     };
 
@@ -83,7 +71,6 @@ export function notionBlocksToPlainText(
       const rt: NotionRichText[] = (block[t] as { rich_text?: NotionRichText[] })?.rich_text ?? [];
       const text = richTextToString(rt, preserveMarks).trim();
       if (text) {
-        // estilo simple: encabezado + salto
         lines.push(text);
         lines.push(""); // espacio debajo del heading
       }
@@ -95,9 +82,8 @@ export function notionBlocksToPlainText(
       const rt: NotionRichText[] = (block.paragraph as { rich_text?: NotionRichText[] })?.rich_text ?? [];
       const text = richTextToString(rt, preserveMarks).trim();
 
-      // Notion a veces manda paragraphs vacíos
       if (text) lines.push(text);
-      else lines.push(""); // conserva la pausa si quieres “respiraciones”
+      else lines.push("");
       continue;
     }
 
@@ -110,7 +96,6 @@ export function notionBlocksToPlainText(
     }
 
     if (t === "numbered_list_item") {
-      // lista numerada continua
       if (!inNumberedList) {
         inNumberedList = true;
         orderedNumber = 0;
@@ -130,7 +115,6 @@ export function notionBlocksToPlainText(
       continue;
     }
 
-    // Otros tipos (to_do, quote, callout, toggle, etc.) — fallback
     closeNumberedIfNeeded();
     const maybe = (block[t] as { rich_text?: NotionRichText[] })?.rich_text;
     if (Array.isArray(maybe) && maybe.length) {
@@ -139,11 +123,9 @@ export function notionBlocksToPlainText(
     }
   }
 
-  // Limpieza final
   let out = lines.join("\n");
 
   if (trimExtraBlankLines) {
-    // colapsa más de 2 saltos seguidos en máximo 2
     out = out.replace(/\n{3,}/g, "\n\n").trim() + "\n";
   }
 
