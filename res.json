@@ -1,0 +1,2560 @@
+{
+    "object": "list",
+    "results": [
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8080-802d-e8c68b4aeb6e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 1 — Hook (0–10s)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 1 — Hook (0–10s)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8086-970c-c63de7bcbe5e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Setup de grabación, dos proyectos fullstack abiertos",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Setup de grabación, dos proyectos fullstack abiertos",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8074-9f4e-ee4c19ee3429",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8045-987a-d0520c43e523",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Nuxt vs Next. Vue vs React en modo fullstack.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Nuxt vs Next. Vue vs React en modo fullstack.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8041-bc88-c53b9ca8f8c9",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "No es frontend wars… es ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "No es frontend wars… es ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "cómo decides construir apps completas en 2026",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "cómo decides construir apps completas en 2026",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-807b-b539-c5835c554be0",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎬 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎬 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Editor:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Editor:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Sonido “VS”, split screen inmediato.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Sonido “VS”, split screen inmediato.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8096-be44-c21a1ed75fdb",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80e7-a128-c88ea59a5bfc",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 2 — Qué tienen en común (10–30s)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 2 — Qué tienen en común (10–30s)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-802b-8f47-dc83c01571d4",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Pamsho a cámara",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Pamsho a cámara",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80a5-aeff-dcef5c5863ee",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80a1-95b6-d4e6160b7fca",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“Ambos hacen lo mismo: SSR, routing automático, SEO, backend ligero, performance.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“Ambos hacen lo mismo: SSR, routing automático, SEO, backend ligero, performance.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80d5-9d6a-f9b0bd4e3e39",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "La diferencia no está en ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "La diferencia no está en ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "qué pueden hacer",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": true,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "qué pueden hacer",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "… sino en ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "… sino en ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "cómo se sienten al usarlos",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "cómo se sienten al usarlos",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8044-a868-cb8290ae773b",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎬 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎬 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Editor:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Editor:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Checklist idéntico para ambos.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Checklist idéntico para ambos.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80cf-a10e-cd1fa68a72a1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8024-aea8-f65538c36cbf",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 3 — Filosofía de cada uno (30–1:05)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 3 — Filosofía de cada uno (30–1:05)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-803e-b8ba-fe860e2bd88e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Pantalla con bullets",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Pantalla con bullets",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80ca-bcb2-e1947029b7b9",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8086-86f2-e27b25ef13da",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“- ****: poder y flexibilidad. React + Server Components + ecosistema gigante.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“- ****: poder y flexibilidad. React + Server Components + ecosistema gigante.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80c5-a78f-c19e12fda617",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "bulleted_list_item",
+            "bulleted_list_item": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "***: experiencia cuidada. Convenciones claras, menos decisiones, menos fricción.”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "***: experiencia cuidada. Convenciones claras, menos decisiones, menos fricción.”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8006-977e-f3b62abbab65",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎬 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎬 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Editor:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Editor:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Next = toolbox gigante 🧰 / Nuxt = camino señalizado 🪧",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Next = toolbox gigante 🧰 / Nuxt = camino señalizado 🪧",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80d5-9eac-fa192db4431b",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80c4-a471-ffa19ea558f8",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 4 — En el día a día del dev (1:05–1:30)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 4 — En el día a día del dev (1:05–1:30)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80c1-a6ea-f5d1b91e2158",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " VS Code",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " VS Code",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80c7-ab6e-cf3be2389f1e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-809c-b0d2-f2d2c40b59c1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“Next te deja hacer casi cualquier cosa… ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“Next te deja hacer casi cualquier cosa… ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "si sabes lo que haces",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "si sabes lo que haces",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-800e-8a74-fbe76e1db1b4",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Nuxt te guía más: estructura, carpetas, data fetching… todo tiene un lugar lógico.”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Nuxt te guía más: estructura, carpetas, data fetching… todo tiene un lugar lógico.”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8093-a2c3-e69889f3ab2a",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎬 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎬 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Editor:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Editor:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Proyecto Next con opciones vs Nuxt ordenado desde el inicio.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Proyecto Next con opciones vs Nuxt ordenado desde el inicio.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8015-be67-cc348f15db98",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80d7-a4ec-e295aec6576e",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 5 — ¿Cuál conviene hoy? (1:30–1:50)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 5 — ¿Cuál conviene hoy? (1:30–1:50)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80e6-8f53-cfa2e0f37302",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Pamsho caminando",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Pamsho caminando",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8062-a6c7-e124bf9daf0c",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-804b-9a65-dfe824ffcb75",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“Mercado laboral, startups globales, edge y hype → ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“Mercado laboral, startups globales, edge y hype → ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Next",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Next",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80c4-8796-eea41ab29462",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "DX, equipos pequeños, Vue lovers, menos estrés → ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "DX, equipos pequeños, Vue lovers, menos estrés → ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Nuxt",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Nuxt",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80bd-ace7-c513c9bccadd",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "No es mejor vs peor… es ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "No es mejor vs peor… es ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "control vs claridad",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "control vs claridad",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": ".”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": ".”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-803b-9029-ef74562620de",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎬 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎬 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Editor:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Editor:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Balanza: “Flexibilidad” vs “Simplicidad”.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Balanza: “Flexibilidad” vs “Simplicidad”.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80be-ae59-fbeec03717f1",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "divider",
+            "divider": {}
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-808c-8955-c733c2ae0996",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎭 ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎭 ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "ESCENA 6 — Cierre (1:50–2:00)",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "ESCENA 6 — Cierre (1:50–2:00)",
+                        "href": null
+                    }
+                ],
+                "is_toggleable": false,
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-807a-b09c-ebffb2292dc7",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Lugar:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Lugar:",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": " Plano cerrado",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": " Plano cerrado",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8005-9b8e-db58426fcbb8",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "🎙️ ",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "🎙️ ",
+                        "href": null
+                    },
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Pamsho:",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": true,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Pamsho:",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8063-922f-fa8b4ec40475",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "“Next te empuja al límite del fullstack moderno.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "“Next te empuja al límite del fullstack moderno.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-807a-adf2-c9176a940d8b",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Nuxt te deja construir sin pelearte con el framework.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Nuxt te deja construir sin pelearte con el framework.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-80be-a2a3-ce8a3387d7a3",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Aprende el que encaje con tu forma de pensar… y el otro se vuelve fácil después.",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Aprende el que encaje con tu forma de pensar… y el otro se vuelve fácil después.",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8012-9055-f89c49ff1961",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T05:06:00.000Z",
+            "last_edited_time": "2026-01-12T05:06:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": "Ahora que lo sabes, puedes ser Cada Día Más Fullstack.”",
+                            "link": null
+                        },
+                        "annotations": {
+                            "bold": false,
+                            "italic": false,
+                            "strikethrough": false,
+                            "underline": false,
+                            "code": false,
+                            "color": "default"
+                        },
+                        "plain_text": "Ahora que lo sabes, puedes ser Cada Día Más Fullstack.”",
+                        "href": null
+                    }
+                ],
+                "color": "default"
+            }
+        },
+        {
+            "object": "block",
+            "id": "2e638e35-9f95-8041-93d6-e9013b528a25",
+            "parent": {
+                "type": "page_id",
+                "page_id": "2e638e35-9f95-809e-8251-e201be5e1320"
+            },
+            "created_time": "2026-01-12T04:35:00.000Z",
+            "last_edited_time": "2026-01-12T04:35:00.000Z",
+            "created_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "last_edited_by": {
+                "object": "user",
+                "id": "fe929bb7-d546-4dcd-bc8c-388171d83caf"
+            },
+            "has_children": false,
+            "archived": false,
+            "in_trash": false,
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [],
+                "color": "default"
+            }
+        }
+    ],
+    "next_cursor": null,
+    "has_more": false,
+    "type": "block",
+    "block": {},
+    "request_id": "8cb89810-1061-4f45-bd9c-d4132a018ea9"
+}
