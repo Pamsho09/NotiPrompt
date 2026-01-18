@@ -87,7 +87,7 @@ export default function Page() {
         />
       </div>
 
-      {teleprompter.fullscreen && (
+      {teleprompter.fullscreen && teleprompter.controlsVisible && (
         <TeleprompterControls
           playing={teleprompter.playing}
           onTogglePlay={() => teleprompter.setPlaying(!teleprompter.playing)}
@@ -98,6 +98,7 @@ export default function Page() {
           onSpeedChange={teleprompter.setSpeed}
           font={teleprompter.font}
           onFontChange={teleprompter.setFont}
+          onToggleControls={teleprompter.toggleControls}
           lineHeight={teleprompter.lineHeight}
           onLineHeightChange={teleprompter.setLineHeight}
           marginX={teleprompter.marginX}
@@ -105,6 +106,33 @@ export default function Page() {
           fullscreen={teleprompter.fullscreen}
           onToggleFullscreen={teleprompter.toggleFullscreen}
         />
+      )}
+
+      {teleprompter.fullscreen && !teleprompter.controlsVisible && (
+        <button
+          onClick={teleprompter.toggleControls}
+          style={{
+            position: "fixed",
+            bottom: 20,
+            right: 20,
+            width: 56,
+            height: 56,
+            borderRadius: "50%",
+            border: "1px solid rgba(255,255,255,.2)",
+            background: "rgba(18,23,38,.9)",
+            backdropFilter: "blur(10px)",
+            color: "#e8ecff",
+            fontSize: 24,
+            cursor: "pointer",
+            zIndex: 100,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            boxShadow: "0 4px 20px rgba(0,0,0,.5)",
+          }}
+        >
+          ⬆
+        </button>
       )}
     </div>
   );

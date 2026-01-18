@@ -18,6 +18,8 @@ type UseTeleprompterReturn = {
   setMarginX: (marginX: number) => void;
   fullscreen: boolean;
   toggleFullscreen: () => void;
+  controlsVisible: boolean;
+  toggleControls: () => void;
   handleReset: () => void;
   handleSelect: (item: Item) => void;
 };
@@ -30,6 +32,7 @@ export function useTeleprompter(): UseTeleprompterReturn {
   const [mirror, setMirror] = useState(false);
   const [marginX, setMarginX] = useState(22);
   const [fullscreen, setFullscreen] = useState(false);
+  const [controlsVisible, setControlsVisible] = useState(true);
 
   const toggleFullscreen = useCallback(async () => {
     if (!document.fullscreenElement) {
@@ -47,6 +50,10 @@ export function useTeleprompter(): UseTeleprompterReturn {
         console.error("Failed to exit fullscreen", err);
       }
     }
+  }, []);
+
+  const toggleControls = useCallback(() => {
+    setControlsVisible(prev => !prev);
   }, []);
 
   useEffect(() => {
@@ -114,6 +121,8 @@ export function useTeleprompter(): UseTeleprompterReturn {
     setMarginX,
     fullscreen,
     toggleFullscreen,
+    controlsVisible,
+    toggleControls,
     handleReset,
     handleSelect,
   };
